@@ -1,0 +1,11 @@
+=== ABSTRACT ===
+
+Telecommunications companies use various tools to provide quality services to
+their customers, in addition to the physical connection, which is commonly seen, in
+telecommunications RESTful APIs are used which are responsible for being the “finish
+line” of all protocols that guarantee end user access. The objective of this project is to
+bring a tool capable of analyzing the responses of a provisioning webservice using
+data science in search of patterns to formulate solutions for any problems that may
+occur in a given system resource. This tool uses algorithms for abstraction of data,
+pattern identification and graphic design in a simple and useful web system.
+Keywords: API; Webservice; Provisioning.
